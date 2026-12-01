@@ -7,7 +7,7 @@ const cds = require("@sap/cds");
 const HanaService = require("@cap-js/hana/lib/HANAService");
 
 const logger = cds.log("test/hana/deploy");
-const DB_CREDENTIALS = JSON.parse(process.env.HANA_DB_CREDENTIALS);
+const DB_CREDENTIALS = JSON.parse(process.env.HANA_DB_CREDENTIALS || null) || {};
 const { SYSTEM_USER, DB_CONNECTION } = DB_CREDENTIALS;
 const EVENT_QUEUE_PREFIX = "AFC_TEST_EVENT_QUEUE";
 
