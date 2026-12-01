@@ -62,7 +62,7 @@
     "@sap/cds": "^10.2.2",
     "@sap/cds-dk": "^10.2.1",
     "eslint": "^10.15.0",
-    "eslint-config-prettier": "^9.0.0",
+    "eslint-config-prettier": "^9.1.2",
     "eslint-plugin-jest": "^29.17.1",
     "globals": "^17.14.0",
     "jest": "^30.5.2",

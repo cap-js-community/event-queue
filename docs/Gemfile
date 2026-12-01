@@ -1,10 +1,10 @@
 source "https://rubygems.org"
 
 # https://github.com/ruby/ruby
-ruby ">= 3.4.7"
+ruby ">= 3.4.13"
 
 # https://jekyllrb.com/docs/installation/
-gem "jekyll", "~> 4.3"
+gem "jekyll", "~> 4.4", ">= 4.4.1"
 
 # Ruby 4.0 removed these from default gems
 gem "logger"
