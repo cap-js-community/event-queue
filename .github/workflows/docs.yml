@@ -26,13 +26,13 @@ jobs:
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
       - uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "4.0.10"
+          ruby-version: "4.1.0"
           bundler-cache: true
           working-directory: docs
       - name: Build Jekyll site
         run: bundle exec jekyll build --source . --destination ./_site
         working-directory: docs
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5
         with:
           path: docs/_site
 
