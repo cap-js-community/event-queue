@@ -1,7 +1,7 @@
 source "https://rubygems.org"
 
 # https://github.com/ruby/ruby
-ruby ">= 3.4.7"
+ruby ">= 4.1.0"
 
 # https://jekyllrb.com/docs/installation/
 gem "jekyll", "~> 4.3"
